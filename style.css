@@ -57,6 +57,7 @@ nav a:hover, .footer-links a:hover { color: var(--accent); }
 .project-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.15rem, 3vw, 3rem); }
 .project { min-width: 0; border-bottom: 1px solid var(--line); }
 .project-visual { display: grid; place-items: center; position: relative; overflow: hidden; isolation: isolate; aspect-ratio: 5 / 4; background: linear-gradient(145deg, var(--from), var(--to)); }
+.project-visual img[hidden] { display: none; }
 .project-visual img { display: block; width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; transition: transform .35s ease; }
 .image-index { position: absolute; left: .65rem; top: .65rem; padding: .3rem .45rem; font: .75rem ui-monospace, monospace; color: var(--ink); background: #151515; }
 .artwork { font-size: clamp(5rem, 16vw, 16rem); font-weight: 800; line-height: .8; color: #f3f0e9; letter-spacing: -.1em; padding-right: .1em; }

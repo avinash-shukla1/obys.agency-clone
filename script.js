@@ -1,4 +1,10 @@
 (() => {
+  for (const image of document.querySelectorAll(".project-visual img")) {
+    const showFallback = () => { image.hidden = true; };
+    image.addEventListener("error", showFallback, { once: true });
+    if (image.complete && image.naturalWidth === 0) showFallback();
+  }
+
   const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
   if (!Element.prototype.animate) return;
 
